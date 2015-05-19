@@ -1,4 +1,4 @@
-Spells creation
+Spell structure
 ===============
 Spell effects:
 
