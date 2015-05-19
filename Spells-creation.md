@@ -1,6 +1,8 @@
 Spells creation
-Spell is composed by SpellId and SpellValues. SpellValues defines effects of each spell and their values.
+===============
 
+###Info
+Spell is composed by SpellId and SpellValues. SpellValues defines effects of each spell and their values. <br/>
 SpellValues database:
 	SpellEffectId,
 	Target,
