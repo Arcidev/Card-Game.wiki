@@ -3,18 +3,23 @@ Spells creation
 Spell effects:
 
     SPELL_EFFECT_NAME          | SPELL_EFFEC_ID | EFFECT_VALUE_1 | EFFECT_VALUE_2 | EFFECT_VALUE_3 | EFFECT_VALUE_4
-    SPELL_EFFECT_DIRECT_DAMAGE | 1
-    SPELL_EFFECT_APPLY_AURA    | 2
+    SPELL_EFFECT_DIRECT_DAMAGE | 1              | DAMAGE         | NOT_USED       | NOT_USED       | NOT_USED
+    SPELL_EFFECT_APPLY_AURA    | 2              | AURA_EFFECT_ID | AURA_DURATION  | AURA_VALUE_1   | AURA_VALUE_2
 
-Contains:
+Spell targets:
 
-    Opcode (hex : 4)
-    Opcode (dec)
-    Ctor or Packet reader / writer
-    CallHandler for Jams, Vtable offset for CMSG, empty for legacy
-    Offset for Jam calculations
-    Type
+    TARGET_NAME              | TARGET_ID
+    TARGET_UNIT_CASTER       | 0
+    TARGET_UNIT_TARGET_ENEMY | 1
+    
+Spell aura effects:
 
-* 0x0002  2  006BE279  006E2749  0  SMSG
-* 0x0003  3  006CDAA1  006F8150  1  SMSG
-* 0x0006  6  006ED641  006D7866  2  SMSG
+    SPELL_AURA_EFFECT_NAME        | AURA_EFFECT_ID | AURA_VALUE_1  | AURA_VALUE_2
+    SPELL_AURA_EFFECT_DAMAGE      | 1              | TICK_INTERVAL | DAMAGE
+    SPELL_AURA_EFFECT_MODIFY_STAT | 2              | CARD_STAT_ID  | VALUE
+
+Card stats:
+
+    CARD_STAT_NAME    | CARD_STAT_ID
+    CARD_STAT_DEFENSE | 1
+    CARD_STAT_DAMAGE  | 2
