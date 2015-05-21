@@ -11,9 +11,10 @@ Spell attributes:
 
 Spell targets:
 
-    TARGET_NAME              | TARGET_ID
-    TARGET_UNIT_CASTER       | 0
-    TARGET_UNIT_TARGET_ENEMY | 1
+    TARGET_NAME               | TARGET_ID
+    TARGET_UNIT_CASTER        | 0
+    TARGET_UNIT_TARGET_ENEMY  | 1
+    TARGET_UNIT_TARGET_FRIEND | 2
     
 Spell aura effects:
 
