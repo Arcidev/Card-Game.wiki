@@ -5,6 +5,7 @@ Spell effects:
     SPELL_EFFECT_NAME          | SPELL_EFFECT_ID | EFFECT_VALUE_1 | EFFECT_VALUE_2 | EFFECT_VALUE_3 | EFFECT_VALUE_4
     SPELL_EFFECT_DIRECT_DAMAGE | 1               | DAMAGE         | NOT_USED       | NOT_USED       | NOT_USED
     SPELL_EFFECT_APPLY_AURA    | 2               | AURA_EFFECT_ID | AURA_DURATION  | AURA_VALUE_1   | AURA_VALUE_2
+    SPELL_EFFECT_HEAL          | 3               | HEAL           | NOT_USED       | NOT_USED       | NOT_USED
 
 Spell attributes:
 
@@ -12,9 +13,8 @@ Spell attributes:
 Spell targets:
 
     TARGET_NAME               | TARGET_ID
-    TARGET_UNIT_CASTER        | 0
-    TARGET_UNIT_TARGET_ENEMY  | 1
-    TARGET_UNIT_TARGET_FRIEND | 2
+    TARGET_UNIT_TARGET_ENEMY  | 0
+    TARGET_UNIT_TARGET_FRIEND | 1
     
 Spell aura effects:
 
