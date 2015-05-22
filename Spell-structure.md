@@ -21,6 +21,7 @@ Spell aura effects:
     SPELL_AURA_EFFECT_NAME        | AURA_EFFECT_ID | AURA_VALUE_1  | AURA_VALUE_2
     SPELL_AURA_EFFECT_DAMAGE      | 1              | TICK_INTERVAL | DAMAGE
     SPELL_AURA_EFFECT_MODIFY_STAT | 2              | CARD_STAT_ID  | VALUE
+    SPELL_AURA_EFFECT_HEAL        | 3              | TICK_INTERVAL | HEAL
 
 Card stats:
 
