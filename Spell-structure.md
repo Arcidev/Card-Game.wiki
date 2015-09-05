@@ -2,7 +2,7 @@ Spell structure
 ===============
 Spell effects:
 
-    **SPELL_EFFECT_NAME**          | **SPELL_EFFECT_ID** | **EFFECT_VALUE_1** | **EFFECT_VALUE_2** | **EFFECT_VALUE_3** | **EFFECT_VALUE_4**
+    <b>SPELL_EFFECT_NAME</b>          | **SPELL_EFFECT_ID** | **EFFECT_VALUE_1** | **EFFECT_VALUE_2** | **EFFECT_VALUE_3** | **EFFECT_VALUE_4**
     SPELL_EFFECT_DIRECT_DAMAGE | 0               | DAMAGE         | NOT_USED       | NOT_USED       | NOT_USED
     SPELL_EFFECT_APPLY_AURA    | 1               | AURA_EFFECT_ID | AURA_DURATION  | AURA_VALUE_1   | AURA_VALUE_2
     SPELL_EFFECT_HEAL          | 2               | HEAL           | NOT_USED       | NOT_USED       | NOT_USED
