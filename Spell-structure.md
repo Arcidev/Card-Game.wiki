@@ -15,6 +15,7 @@ Spell targets:
     TARGET_NAME               | TARGET_ID
     TARGET_UNIT_TARGET_ENEMY  | 0
     TARGET_UNIT_TARGET_FRIEND | 1
+    TARGET_UNIT_CLEAVE_ENEMY  | 2
     
 Spell aura effects:
 
