@@ -9,6 +9,10 @@ Spell effects:
 
 Spell attributes:
 
+    SPELL_ATTRIBUTE_NAME               | SPELL_ATTRIBUTE_VALUE
+    SPELL_ATTRIBUTE_TARGET_MELEE       | 1
+    SPELL_ATTRIBUTE_TARGET_SELF        | 2
+    SPELL_ATTRIBUTE_HIDE_TARGET_CLIENT | 4
 
 Spell targets:
 
