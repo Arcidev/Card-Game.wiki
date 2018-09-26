@@ -10,10 +10,10 @@ Spell effects:
 
 Spell attributes:
 
-    SPELL_ATTRIBUTE_NAME          | SPELL_ATTRIBUTE_VALUE
-    SPELL_ATTRIBUTE_TARGET_MELEE  | 1
-    SPELL_ATTRIBUTE_TARGET_SELF   | 2
-    SPELL_ATTRIBUTE_APPLY_DEFENSE | 4
+    SPELL_ATTRIBUTE_NAME                | SPELL_ATTRIBUTE_VALUE
+    SPELL_ATTRIBUTE_TARGET_MELEE        | 1
+    SPELL_ATTRIBUTE_TARGET_EXCLUDE_SELF | 2
+    SPELL_ATTRIBUTE_APPLY_DEFENSE       | 4
 
 Spell targets:
 
@@ -21,13 +21,15 @@ Spell targets:
     TARGET_UNIT_TARGET_ENEMY  | 0
     TARGET_UNIT_TARGET_FRIEND | 1
     TARGET_UNIT_CLEAVE_ENEMY  | 2
+    TARGET_UNIT_SELF          | 3
     
 Spell aura effects:
 
-    SPELL_AURA_EFFECT_NAME        | AURA_EFFECT_ID | AURA_VALUE_1  | AURA_VALUE_2
+    SPELL_AURA_EFFECT_NAME        | AURA_EFFECT_ID | AURA_VALUE_1  | AURA_VALUE_2 | Description
     SPELL_AURA_EFFECT_DAMAGE      | 0              | TICK_INTERVAL | DAMAGE
     SPELL_AURA_EFFECT_MODIFY_STAT | 1              | CARD_STAT_ID  | VALUE
     SPELL_AURA_EFFECT_HEAL        | 2              | TICK_INTERVAL | HEAL
+    SPELL_AURA_EFFECT_MORPH       | 3              | MANA_APPLY    | MANA_REMOVE  | Percentage of mana to be set upon apply/remove based on morphed target (apply) and self (remove)
 
 Card stats:
 
