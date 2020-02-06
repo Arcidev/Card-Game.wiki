@@ -35,7 +35,7 @@ Spell aura effects:
 
 Card stats:
 
-    CARD_STAT_NAME    | CARD_STAT_ID
+    CARD_STAT_NAME               | CARD_STAT_ID
     CARD_STAT_DEFENSE            | 1
     CARD_STAT_DAMAGE             | 2
     CARD_STAT_DAMAGE_TAKEN       | 4
