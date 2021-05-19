@@ -8,6 +8,7 @@ Spell effects:
     SPELL_EFFECT_HEAL             | 2               | HEAL           | NOT_USED       | NOT_USED       | NOT_USED
     SPELL_EFFECT_DRAIN            | 3               | DRAIN_HEALTH   | RESTORE_HEALTH | DRAIN_MANA     | RESTORE_MANA
     SPELL_EFFECT_REMOVE_AURA_TYPE | 4               | AURA_EFFECT_ID | REMOVE_COUNT   | NOT_USED       | NOT_USED
+    SPELL_EFFECT_SWAP             | 5               | NOT_USED       | NOT_USED       | NOT_USED       | NOT_USED
 
 Spell attributes:
 
@@ -16,6 +17,7 @@ Spell attributes:
     SPELL_ATTRIBUTE_TARGET_EXCLUDE_SELF | 2
     SPELL_ATTRIBUTE_APPLY_DEFENSE       | 4
     SPELL_ATTRIBUTE_AURA_EXCLUSIVE      | 8
+    SPELL_ATTRIBUTE_CONTINUE_MOVE       | 16
 
 Spell targets:
 
